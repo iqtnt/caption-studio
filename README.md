@@ -14,6 +14,8 @@ Real-time English-to-Arabic desktop caption overlay for live streams on Windows.
 ```bash
 git clone https://github.com/iqtnt/caption-studio.git
 cd caption-studio
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
 
@@ -21,3 +23,5 @@ pip install -r requirements.txt
 ```bash
 python app.py
 ```
+
+Note: This project runs exclusively on PowerShell.
