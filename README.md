@@ -12,11 +12,7 @@ Real-time English-to-Arabic desktop caption overlay for live streams on Windows.
 ## Installation
 
 ```bash
-git clone https://github.com/iqtnt/caption-studio.git
-cd caption-studio
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
+git clone https://github.com/iqtnt/caption-studio.git; cd caption-studio; if (-not (Test-Path .venv)) { python -m venv .venv }; Get-ChildItem .venv\Lib\site-packages -Filter "~*" -ErrorAction SilentlyContinue | Remove-Item -Recurse -Force; .\.venv\Scripts\python.exe -m pip install --upgrade pip --no-warn-script-location; .\.venv\Scripts\python.exe -m pip install -r requirements.txt; .\.venv\Scripts\python.exe app.py
 ```
 
 ## Usage
